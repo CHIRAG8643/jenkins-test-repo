@@ -1,0 +1,7 @@
+pipeline:
+  stages:
+    - "Checkout"
+    - "Build"
+    - "Unit Test"
+    - "Security Scan"
+    - "Deploy"
